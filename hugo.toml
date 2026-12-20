@@ -1,0 +1,17 @@
+baseURL = 'https://irohahaha.github.io/'
+languageCode = 'zh-cn'
+title = 'irohahaha 的博客'
+theme = 'PaperMod'
+hasCJKLanguage = true
+defaultContentLanguage = 'zh'
+timeZone = 'Asia/Shanghai'
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+    style = 'github'
+  [markup.goldmark.renderer]
+    unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
