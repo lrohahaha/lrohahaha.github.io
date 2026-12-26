@@ -5,6 +5,7 @@ theme = 'PaperMod'
 hasCJKLanguage = true
 defaultContentLanguage = 'zh'
 timeZone = 'Asia/Shanghai'
+mainSections = ["posts", "学习笔记"]
 
 [markup]
   [markup.highlight]
