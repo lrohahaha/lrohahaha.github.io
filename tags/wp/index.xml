@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Wp on lrohahaha 的博客</title><link>https://lrohahaha.github.io/tags/wp/</link><description>Recent content in Wp on lrohahaha 的博客</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://lrohahaha.github.io/tags/wp/index.xml" rel="self" type="application/rss+xml"/><item><title>26极客复现</title><link>https://lrohahaha.github.io/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/26geek-wp/</link><pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate><guid>https://lrohahaha.github.io/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/26geek-wp/</guid><description>&lt;h2 id="保卫玉米"&gt;保卫玉米&lt;/h2&gt;
+&lt;p&gt;在get里面，传递name:&lt;/p&gt;
+&lt;p&gt;&lt;img alt="image-20261031124908990" decoding="async" loading="lazy" src="https://lrohahaha.github.io/26geek-wp/image-20261031124908990.png"&gt;&lt;/p&gt;
+&lt;p&gt;/join标签页，发送post：action=join&lt;/p&gt;
+&lt;p&gt;&lt;img alt="image-20261031125007884" decoding="async" loading="lazy" src="https://lrohahaha.github.io/26geek-wp/image-20261031125007884.png"&gt;&lt;/p&gt;
+&lt;p&gt;修改浏览器&lt;/p&gt;
+&lt;p&gt;&lt;img alt="image-20261031130528258" decoding="async" loading="lazy" src="https://lrohahaha.github.io/26geek-wp/image-20261031130528258.png"&gt;&lt;/p&gt;
+&lt;p&gt;抓包到攻击，修改伤害，响应中得到flag&lt;/p&gt;
+&lt;p&gt;&lt;img alt="image-20261226143024146" decoding="async" loading="lazy" src="https://lrohahaha.github.io/26geek-wp/image-20261226143024146.png"&gt;&lt;/p&gt;
+&lt;h2 id="丹特丽安の書架"&gt;丹特丽安の書架&lt;/h2&gt;
+&lt;p&gt;&lt;img alt="image-20261226172011999" decoding="async" loading="lazy" src="https://lrohahaha.github.io/26geek-wp/image-20261226172011999.png"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="image-20261226172032027" decoding="async" loading="lazy" src="https://lrohahaha.github.io/26geek-wp/image-20261226172032027.png"&gt;&lt;/p&gt;</description></item></channel></rss>
